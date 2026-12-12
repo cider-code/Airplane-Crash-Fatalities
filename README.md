@@ -1,5 +1,3 @@
-# Airplane-Crash-Fatalities
-
 # Airplane Crash Fatalities: Where, Who, and How Many
 
 A Power BI dashboard that looks at decades of airplane crash records to see where the deadliest accidents happened, which operators and routes show up most, and how fatalities are spread around the world.
