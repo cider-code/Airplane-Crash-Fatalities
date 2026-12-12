@@ -1,8 +1,13 @@
 # Airplane Crash Fatalities: Where, Who, and How Many
 
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-M-217346)
+![DAX](https://img.shields.io/badge/DAX-Measures-blue)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+
 A Power BI dashboard that looks at decades of airplane crash records to see where the deadliest accidents happened, which operators and routes show up most, and how fatalities are spread around the world.
 
-![Dashboard preview](images/dashboard.png)
+![Dashboard preview](https://github.com/cider-code/Airplane-Crash-Fatalities/blob/main/Airplane_crash.png)
 
 ## Why I built this
 
@@ -22,6 +27,17 @@ Aviation safety is one of those topics where the numbers feel heavy. Every row i
 **Some routes stand out for the wrong reasons.** "Training" and "Test flight" are the top entries, which tells me a lot of the deadliest records aren't passenger routes at all. Of the named routes, Tenerife to Las Palmas and Tokyo to Osaka lead.
 
 **Several of the highest-fatality cities are in Vietnam.** Saigon, Kham Duc, Phan Rang and Hoi An all appear near the top of the city chart. Combined with the military operators ranking so high, that points to wartime flying being a big part of the story. Beyond the top few cities, the line drops off fairly gradually.
+
+## Tech Stack
+
+| Layer | Tool | What I used it for |
+|---|---|---|
+| Data source | Excel (.xlsx) | The raw Airplane Crashes and Fatalities dataset |
+| Data cleaning | Power Query (M) | Type fixes, fill-downs, splitting Location into City and Region, replacing blanks with 0, removing unused columns |
+| Data modeling | Power BI Desktop | Calendar date table and the model behind the visuals |
+| Calculations | DAX | Date table, helper columns, and measures such as Total Fatalities and Total Crashes |
+| Visualization | Power BI | Column, bar and line charts, a map visual, KPI cards, and a Region slicer |
+| Version control | Git and GitHub | Hosting the project files and this README |
 
 ## How it's built
 
